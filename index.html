@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC University Annual Tech Fest 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">ABC Tech Fest</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                <li><a href="#sponsors" class="nav-link">Sponsors</a></li>
+                <li><a href="#registration" class="nav-link">Register</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">ABC University Tech Fest 2025</h1>
+            <p class="hero-subtitle">Innovation • Technology • Excellence</p>
+            <p class="hero-date">March 15-17, 2025</p>
+            <a href="#registration" class="cta-button">Register Now</a>
+        </div>
+        <div class="hero-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Tech Fest</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Welcome to ABC University's most anticipated event of the year! Our Annual Tech Fest brings together the brightest minds, innovative technologies, and creative talents from across the nation.</p>
+                    <p>Experience three days packed with competitive coding challenges, cutting-edge robotics demonstrations, inspiring guest lectures from industry leaders, and vibrant cultural performances. Whether you're a tech enthusiast, a budding entrepreneur, or simply curious about the future of technology, this event is designed for you.</p>
+                    <p>Join us in celebrating innovation, fostering collaboration, and pushing the boundaries of what's possible in the world of technology and creativity.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>5000+</h3>
+                        <p>Participants</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>50+</h3>
+                        <p>Events</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>₹10L+</h3>
+                        <p>Prize Pool</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2 class="section-title">Featured Events</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-icon">💻</div>
+                    <h3>Coding Contests</h3>
+                    <p>Test your programming skills in our competitive coding challenges. From algorithms to data structures, showcase your expertise and win exciting prizes.</p>
+                    <ul class="event-features">
+                        <li>CodeSprint Marathon</li>
+                        <li>Hackathon 24hrs</li>
+                        <li>Bug Hunt Challenge</li>
+                    </ul>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">🤖</div>
+                    <h3>Robotics Competition</h3>
+                    <p>Design, build, and program robots to compete in various challenges. Show off your engineering prowess and innovative problem-solving abilities.</p>
+                    <ul class="event-features">
+                        <li>Line Following Robot</li>
+                        <li>Robo Wars Arena</li>
+                        <li>Autonomous Navigation</li>
+                    </ul>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">🎤</div>
+                    <h3>Guest Lectures</h3>
+                    <p>Learn from industry experts and thought leaders. Gain insights into emerging technologies, career opportunities, and the future of innovation.</p>
+                    <ul class="event-features">
+                        <li>AI & Machine Learning</li>
+                        <li>Blockchain Technology</li>
+                        <li>Startup Success Stories</li>
+                    </ul>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">🎭</div>
+                    <h3>Cultural Events</h3>
+                    <p>Celebrate creativity and talent through music, dance, drama, and art. Experience the perfect blend of technology and culture.</p>
+                    <ul class="event-features">
+                        <li>Tech Music Night</li>
+                        <li>Flash Mob Performance</li>
+                        <li>Cultural Showcase</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Event Schedule</h2>
+            <div class="schedule-tabs">
+                <button class="tab-button active" data-day="day1">Day 1 - March 15</button>
+                <button class="tab-button" data-day="day2">Day 2 - March 16</button>
+                <button class="tab-button" data-day="day3">Day 3 - March 17</button>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-day active" id="day1">
+                    <div class="timeline-item">
+                        <div class="timeline-time">09:00 AM</div>
+                        <div class="timeline-content">
+                            <h4>Inauguration Ceremony</h4>
+                            <p>Opening address by the Vice Chancellor and Chief Guest</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">11:00 AM</div>
+                        <div class="timeline-content">
+                            <h4>Coding Contest Begins</h4>
+                            <p>CodeSprint Marathon kickoff - Auditorium A</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">02:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Guest Lecture: AI & Future</h4>
+                            <p>Speaker: Dr. Rajesh Kumar, Tech Lead at Google</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">04:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Robotics Exhibition</h4>
+                            <p>Live demonstrations and project showcase</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="day2">
+                    <div class="timeline-item">
+                        <div class="timeline-time">09:00 AM</div>
+                        <div class="timeline-content">
+                            <h4>Hackathon Begins</h4>
+                            <p>24-hour coding marathon starts - Build innovative solutions</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">11:00 AM</div>
+                        <div class="timeline-content">
+                            <h4>Robo Wars Competition</h4>
+                            <p>Battle arena opens - May the best bot win!</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">03:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Blockchain Workshop</h4>
+                            <p>Hands-on session on Web3 and Cryptocurrency</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">07:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Tech Music Night</h4>
+                            <p>Live performances by campus bands and DJ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="day3">
+                    <div class="timeline-item">
+                        <div class="timeline-time">09:00 AM</div>
+                        <div class="timeline-content">
+                            <h4>Hackathon Presentations</h4>
+                            <p>Teams present their innovative solutions</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">12:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Cultural Showcase</h4>
+                            <p>Dance, drama, and cultural performances</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">03:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Prize Distribution</h4>
+                            <p>Award ceremony for all competition winners</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">05:00 PM</div>
+                        <div class="timeline-content">
+                            <h4>Closing Ceremony</h4>
+                            <p>Vote of thanks and Tech Fest 2025 concludes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsors Section -->
+    <section id="sponsors" class="sponsors">
+        <div class="container">
+            <h2 class="section-title">Our Sponsors</h2>
+            <div class="sponsor-tier">
+                <h3 class="tier-title">Title Sponsor</h3>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo large">TechCorp</div>
+                </div>
+            </div>
+            <div class="sponsor-tier">
+                <h3 class="tier-title">Platinum Sponsors</h3>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo medium">InnovateLabs</div>
+                    <div class="sponsor-logo medium">CodeWorks</div>
+                </div>
+            </div>
+            <div class="sponsor-tier">
+                <h3 class="tier-title">Gold Sponsors</h3>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo">FutureTech</div>
+                    <div class="sponsor-logo">RoboSystems</div>
+                    <div class="sponsor-logo">DataMinds</div>
+                    <div class="sponsor-logo">CloudScale</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="registration">
+        <div class="container">
+            <h2 class="section-title">Register Now</h2>
+            <div class="registration-content">
+                <form id="registrationForm" class="registration-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                            <span class="error-message" id="firstNameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                            <span class="error-message" id="lastNameError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="university">University/College *</label>
+                            <input type="text" id="university" name="university" required>
+                            <span class="error-message" id="universityError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="year">Year of Study *</label>
+                            <select id="year" name="year" required>
+                                <option value="">Select Year</option>
+                                <option value="1">1st Year</option>
+                                <option value="2">2nd Year</option>
+                                <option value="3">3rd Year</option>
+                                <option value="4">4th Year</option>
+                                <option value="graduate">Graduate</option>
+                            </select>
+                            <span class="error-message" id="yearError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Events *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="coding">
+                                <span>Coding Contests</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="robotics">
+                                <span>Robotics Competition</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="lectures">
+                                <span>Guest Lectures</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="cultural">
+                                <span>Cultural Events</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="eventsError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span>I agree to the terms and conditions *</span>
+                        </label>
+                        <span class="error-message" id="termsError"></span>
+                    </div>
+                    <button type="submit" class="submit-button">Complete Registration</button>
+                </form>
+                <div id="successMessage" class="success-message">
+                    <h3>Registration Successful!</h3>
+                    <p>Thank you for registering for ABC University Tech Fest 2025. A confirmation email has been sent to your registered email address.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>ABC University Campus<br>Main Auditorium Complex<br>New Delhi, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>techfest@abcuniversity.edu<br>support@abctechfest.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 11 1234 5678<br>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <p>📍 ABC University<br>New Delhi, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Tech Fest</h4>
+                    <p>Empowering innovation and fostering technological excellence since 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                        <li><a href="#registration">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ABC University Tech Fest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
